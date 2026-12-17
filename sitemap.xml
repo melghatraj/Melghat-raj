@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-SITE after Netlify deployment; update lastmod when pages change. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-SITE.netlify.app/</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/national.html</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/maharashtra.html</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/amaravati-district.html</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/amaravati.html</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/achalpur.html</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/dharni.html</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/chikhaldara.html</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/chandur-bazar.html</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/daryapur.html</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/advertisements.html</loc></url>
+  <url><loc>https://YOUR-SITE.netlify.app/tourism.html</loc></url>
+</urlset>
